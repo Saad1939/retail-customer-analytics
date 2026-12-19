@@ -1,0 +1,13 @@
+# raw data is 45 MB and reproducible with src/download_data.py
+data/raw/*.xlsx
+data/raw/*.zip
+data/raw/*.parquet
+data/processed/*.parquet
+db/*.duckdb
+db/*.wal
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
